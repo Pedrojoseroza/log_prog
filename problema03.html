@@ -1,0 +1,25 @@
+<meta charset="UTF-8">
+<script>
+    let limite = Number(prompt('Informe um número inteiro maior que zero: '));
+    while (isNaN(limite)|| limite < 0 || !Number.isInteger(limite)) {
+        alert('Informe um número válido!!!');
+        limite = Number(prompt('Informe um número inteiro maior que zero: '));
+    }
+    const primos = [];
+    for (let num = 2; num <= limite; num++) {
+        let divisores = 0;
+        for (let i = 1; i <= num; i++) {
+        if (num % i == 0) {
+            divisores++;
+        }
+        }
+        if (divisores == 2) {
+            primos.push(num);
+        }
+    }
+    if (primos.length > 0) {
+        alert(`Os números primos até o número ${limite}, são: ${primos.join(", ")}.`);
+    } else {
+        alert(`Não temos nenhum número primo até o número ${limite}.`);
+    }
+</script>

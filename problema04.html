@@ -1,0 +1,19 @@
+<meta charset="UTF-8">
+<script>
+    
+    let palavra = prompt("Insira uma palavra qualquer: ").trim().toLowerCase();
+    while (!isNaN(palavra)) {
+        alert('Insira uma palavra, não um número!');
+        palavra = prompt("Insira uma palavra qualquer: ").trim().toLowerCase();
+    }
+    const vogais = ['a','e', 'i', 'o', 'u'];
+    let contador = 0;
+    for (const letra of palavra) {
+        if (vogais.includes(letra.toLowerCase())) {
+            contador++;
+        }
+    }
+    if (contador > 0) {
+        alert(`A palavra "${palavra}" possui ${contador} vogais.`);
+    }
+</script>

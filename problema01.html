@@ -1,0 +1,36 @@
+<meta charset="UTF-8">
+<script>
+    let primeiroNum = Number(prompt('Insira o primeiro número: '));
+    while (isNaN(primeiroNum)) {
+        alert("Insira um número válido!");
+        primeiroNum = Number(prompt('Insira o primeiro número VÁLIDO: '));
+   }
+   let segundoNum = Number(prompt('Insira o segundo número: '));
+   while (isNaN(segundoNum)) {
+        alert("Insira um número válido!");
+        segundoNum = Number(prompt('Insira o segundo número VÁLIDO: '));
+   }
+   let operacao = Number(prompt('Escolha uma operação para ser realizada entre os dois números:\n1-soma\n2-subtração\n3-multiplicação\n4-divisão'));
+   const opcoes = [1, 2, 3, 4];
+   while (!opcoes.includes(operacao)) {
+    alert('Insira uma operação válida!!!');
+    operacao =  Number(prompt('Escolha uma operação para ser realizada entre os dois números:\n1-soma\n2-subtração\n3-multiplicação\n4-divisão'));  
+   }
+   switch (operacao) {
+    case 1:
+        alert(`A soma dos dois número é: ${primeiroNum + segundoNum}.`);
+        break;
+    case 2:
+        alert(`A subtração dos números informados é: ${primeiroNum - segundoNum}.`);
+        break;
+    case 3:
+        alert(`A multiplicação dos número informados é: ${primeiroNum * segundoNum}`);
+        break;
+    case 4:
+        if (segundoNum != 0) {
+            alert(`A divisão dos números entre os números informados é: ${primeiroNum / segundoNum}`)
+        } else {
+            alert('Erro! Divisão por zero é impossível!!!');
+        }
+   }
+</script>

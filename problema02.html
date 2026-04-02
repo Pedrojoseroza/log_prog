@@ -1,0 +1,14 @@
+<meta charset="UTF-8">
+<script>
+    let palavra = prompt("Insira uma palavra qualquer: ").trim().toLowerCase();
+    while (!isNaN(palavra)) {
+        alert('Insira uma palavra, não um número!');
+        palavra = prompt("Insira uma palavra qualquer: ").trim().toLowerCase();
+    }
+    const inverso = palavra.split("").reverse().join("");
+    if (palavra === inverso) {
+        alert(`A palavra é um palíndromo!`)
+    } else {
+        alert(`A palavra NÃO é um palíndromo!`);
+    }
+</script>

@@ -1,0 +1,13 @@
+<meta charset="UTF-8">
+<script>
+    let limite = Number(prompt('Informe um número inteiro maior que zero: '));
+    while (isNaN(limite)|| limite < 0 || !Number.isInteger(limite)) {
+        alert('Informe um número válido!!!');
+        limite = Number(prompt('Informe um número inteiro maior que zero: '));
+    }
+    let fatorial = 1;
+    for (let i = limite; i > 1; i--) {
+        fatorial*=i;
+    }
+    alert(`O fatorial do número informado é: ${fatorial}.`);
+</script>
